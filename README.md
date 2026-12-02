@@ -3,6 +3,14 @@
 **Supporting materials for the 4th International AI Championship (AIEF)**
 **Category:** AI in Retail and E-Commerce · **Team size:** 2
 
+<p>
+  <a href="https://mahila-fyp.vercel.app"><img src="https://img.shields.io/badge/Live%20storefront-mahila--fyp.vercel.app-0E75B6?style=flat-square&logo=vercel&logoColor=white" alt="Live storefront" /></a>
+  <img src="https://img.shields.io/badge/Model-IDM--VTON%20(fine--tuned)-EE4C2C?style=flat-square" alt="Model" />
+  <img src="https://img.shields.io/badge/Inference-Serverless%20GPU-6E40C9?style=flat-square" alt="Serverless GPU" />
+  <img src="https://img.shields.io/badge/Dataset-1%2C502%20paired%20samples-2ea44f?style=flat-square" alt="Dataset size" />
+  <img src="https://img.shields.io/badge/Frontend-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+</p>
+
 > A deployed AI virtual try-on service for Pakistani women's eastern-wear. A shopper uploads one full-body photo, picks an outfit from a store catalog, and the system returns a photorealistic image of that garment worn by her — identity, pose and skin tone preserved, the garment's real cut, drape and embroidery transferred.
 
 ---
